@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_launcher_icons: ^0.14.4
   google_fonts: ^6.3.2
+  shared_preferences: ^2.5.3
 
 flutter_launcher_icons:  
   android: "launcher_icon"
